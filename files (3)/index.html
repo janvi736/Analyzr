@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C Static Analyzer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>C Static Analyzer</h1>
+    <p class="subtitle">Paste your C code below and click Analyze</p>
+
+    <textarea id="code" rows="22">
+#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main() {
+
+    int score;
+    printf("%d", score);
+
+    int price = 9.99;
+
+    int name = "Alice";
+
+    int marks[5];
+    marks[5]  = 100;
+    marks[10] = 200;
+
+    char buf[10];
+    gets(buf);
+
+    int x = 10;
+    if(x = 5) {
+        return x / 0;
+    }
+
+    return 0;
+}
+    </textarea>
+
+    <button id="analyze-btn">Analyze</button>
+
+    <div id="summary"></div>
+    <div id="results"></div>
+
+  </div>
+
+  <script src="analyzer.js"></script>
+
+</body>
+</html>
